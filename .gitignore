@@ -1,5 +1,9 @@
+# Virtual environments
+.venv/
+venv/
 # Byte-compiled / optimized / DLL files
 __pycache__/
+*.py[cod]
 *.py[codz]
 *$py.class
 
@@ -52,9 +56,17 @@ coverage.xml
 .pytest_cache/
 cover/
 
+# macOS
+.DS_Store
+
 # Translations
 *.mo
 *.pot
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
 
 # Django stuff:
 *.log
@@ -151,6 +163,8 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
