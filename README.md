@@ -64,11 +64,53 @@ Run the web application:
 python -m streamlit run app.py
 ```
 
+## Spotify API Integration
+
+Moodify uses the Spotify Web API to search and display
+music catalog information.
+
+### Configuration
+
+1. Create an application in the Spotify Developer Dashboard.
+2. Obtain your Client ID and Client Secret.
+3. Copy `.env.example` to `.env`.
+4. Add your credentials to the `.env` file.
+
+A Spotify Premium developer account is required.
+
+### Current Features
+
+- Spotify API authentication
+- Automatic access token renewal before expiration
+- Music catalog search
+- Artist and genre search filters
+- Music and album metadata display
+- Spotify track links
+- Basic error handling
+- Automated unit tests
+
+### Run the application
+
+```bash
+python main.py
+```
+
+### Run tests
+
+```bash
+python -m pytest tests/test_music_api.py -v
+```
+
+### Data Usage
+
+Spotify catalog data is used for search and display only.
+It is not used as input or training data for AI models.
+
 ## Project Status
 
 Under development.
 
-Current stage: Environment setup and project structure.
+Current stage: Spotify API integration.
 
 ## License
 
